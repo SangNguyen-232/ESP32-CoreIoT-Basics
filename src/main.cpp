@@ -11,7 +11,7 @@ void TaskLEDControl(void *pvParameters) {
       digitalWrite(GPIO_NUM_48, LOW); 
     }
     ledState = 1 - ledState;
-    vTaskDelay(500);
+    vTaskDelay(2000);
   }
 }
 
