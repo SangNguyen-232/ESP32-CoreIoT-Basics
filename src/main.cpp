@@ -97,7 +97,7 @@ if (now - lastSend > telemetrySendInterval) {
       if (isnan(temperature) || isnan(humidity)) {
         Serial.println("Failed to read from DHT20!");
       } else {
-        Serial.printf("Temp: %.2f °C, Humi: %.2f %%\n", temperature, humidity);
+        Serial.printf("Temperature: %.2f °C, Humidity: %.2f %%\n", temperature, humidity);
         tb.sendTelemetryData("temperature", temperature);
         tb.sendTelemetryData("humidity", humidity);
       }
