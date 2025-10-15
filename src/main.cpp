@@ -39,7 +39,7 @@ void TaskDHT20(void *pvParameters) {
       Serial.println("----------------------------------------");
       xSemaphoreGive(i2c_mutex);
     }
-    vTaskDelay(2000 / portTICK_PERIOD_MS);
+    vTaskDelay(1000 / portTICK_PERIOD_MS);
   }
 }
 
